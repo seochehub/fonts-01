@@ -15,5 +15,5 @@
 ## 웹폰트로 쓰기
 
 ```css
-@font-face { font-family: '창원단감아삭체'; src: url('https://cdn.jsdelivr.net/gh/seochehub/fonts-01@1.0.0/changwon-dangam-asac/CWDangamAsac-Bold.woff2') format('woff2'); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: '창원단감아삭체'; src: url('https://cdn.jsdelivr.net/gh/seochehub/fonts-01@2.0.0/changwon-dangam-asac/CWDangamAsac-Bold.woff2') format('woff2'); font-weight: 700; font-style: normal; font-display: swap; }
 ```

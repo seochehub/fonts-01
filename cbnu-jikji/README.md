@@ -15,5 +15,5 @@
 ## 웹폰트로 쓰기
 
 ```css
-@font-face { font-family: '충북대 직지체'; src: url('https://cdn.jsdelivr.net/gh/seochehub/fonts-01@1.0.0/cbnu-jikji/CBNUJIKJI.woff2') format('woff2'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: '충북대 직지체'; src: url('https://cdn.jsdelivr.net/gh/seochehub/fonts-01@2.0.0/cbnu-jikji/CBNUJIKJI.woff2') format('woff2'); font-weight: 400; font-style: normal; font-display: swap; }
 ```

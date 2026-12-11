@@ -11,7 +11,7 @@
 ## 웹폰트로 쓰기
 
 ```css
-@font-face { font-family: '쿠키런체'; src: url('https://cdn.jsdelivr.net/gh/seochehub/fonts-01@1.0.0/cookierun/CookieRun-Regular.woff2') format('woff2'); font-weight: 400; font-style: normal; font-display: swap; }
-@font-face { font-family: '쿠키런체'; src: url('https://cdn.jsdelivr.net/gh/seochehub/fonts-01@1.0.0/cookierun/CookieRun-Bold.woff2') format('woff2'); font-weight: 700; font-style: normal; font-display: swap; }
-@font-face { font-family: '쿠키런체'; src: url('https://cdn.jsdelivr.net/gh/seochehub/fonts-01@1.0.0/cookierun/CookieRun-Black.woff2') format('woff2'); font-weight: 900; font-style: normal; font-display: swap; }
+@font-face { font-family: '쿠키런체'; src: url('https://cdn.jsdelivr.net/gh/seochehub/fonts-01@2.0.0/cookierun/CookieRun-Regular.woff2') format('woff2'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: '쿠키런체'; src: url('https://cdn.jsdelivr.net/gh/seochehub/fonts-01@2.0.0/cookierun/CookieRun-Bold.woff2') format('woff2'); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: '쿠키런체'; src: url('https://cdn.jsdelivr.net/gh/seochehub/fonts-01@2.0.0/cookierun/CookieRun-Black.woff2') format('woff2'); font-weight: 900; font-style: normal; font-display: swap; }
 ```

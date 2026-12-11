@@ -15,5 +15,5 @@
 ## 웹폰트로 쓰기
 
 ```css
-@font-face { font-family: '달서힐링체'; src: url('https://cdn.jsdelivr.net/gh/seochehub/fonts-01@1.0.0/dalseo-healing/DalseoHealingMedium.woff2') format('woff2'); font-weight: 500; font-style: normal; font-display: swap; }
+@font-face { font-family: '달서힐링체'; src: url('https://cdn.jsdelivr.net/gh/seochehub/fonts-01@2.0.0/dalseo-healing/DalseoHealingMedium.woff2') format('woff2'); font-weight: 500; font-style: normal; font-display: swap; }
 ```

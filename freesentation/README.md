@@ -13,13 +13,13 @@ OFL 서체입니다. 라이선스 전문은 같은 폴더의 OFL.txt 에 있습�
 ## 웹폰트로 쓰기
 
 ```css
-@font-face { font-family: '프리젠테이션'; src: url('https://cdn.jsdelivr.net/gh/seochehub/fonts-01@1.0.0/freesentation/Freesentation-1Thin.woff2') format('woff2'); font-weight: 250; font-style: normal; font-display: swap; }
-@font-face { font-family: '프리젠테이션'; src: url('https://cdn.jsdelivr.net/gh/seochehub/fonts-01@1.0.0/freesentation/Freesentation-2ExtraLight.woff2') format('woff2'); font-weight: 260; font-style: normal; font-display: swap; }
-@font-face { font-family: '프리젠테이션'; src: url('https://cdn.jsdelivr.net/gh/seochehub/fonts-01@1.0.0/freesentation/Freesentation-3Light.woff2') format('woff2'); font-weight: 300; font-style: normal; font-display: swap; }
-@font-face { font-family: '프리젠테이션'; src: url('https://cdn.jsdelivr.net/gh/seochehub/fonts-01@1.0.0/freesentation/Freesentation-4Regular.woff2') format('woff2'); font-weight: 400; font-style: normal; font-display: swap; }
-@font-face { font-family: '프리젠테이션'; src: url('https://cdn.jsdelivr.net/gh/seochehub/fonts-01@1.0.0/freesentation/Freesentation-5Medium.woff2') format('woff2'); font-weight: 500; font-style: normal; font-display: swap; }
-@font-face { font-family: '프리젠테이션'; src: url('https://cdn.jsdelivr.net/gh/seochehub/fonts-01@1.0.0/freesentation/Freesentation-6SemiBold.woff2') format('woff2'); font-weight: 600; font-style: normal; font-display: swap; }
-@font-face { font-family: '프리젠테이션'; src: url('https://cdn.jsdelivr.net/gh/seochehub/fonts-01@1.0.0/freesentation/Freesentation-7Bold.woff2') format('woff2'); font-weight: 700; font-style: normal; font-display: swap; }
-@font-face { font-family: '프리젠테이션'; src: url('https://cdn.jsdelivr.net/gh/seochehub/fonts-01@1.0.0/freesentation/Freesentation-8ExtraBold.woff2') format('woff2'); font-weight: 800; font-style: normal; font-display: swap; }
-@font-face { font-family: '프리젠테이션'; src: url('https://cdn.jsdelivr.net/gh/seochehub/fonts-01@1.0.0/freesentation/Freesentation-9Black.woff2') format('woff2'); font-weight: 900; font-style: normal; font-display: swap; }
+@font-face { font-family: '프리젠테이션'; src: url('https://cdn.jsdelivr.net/gh/seochehub/fonts-01@2.0.0/freesentation/Freesentation-1Thin.woff2') format('woff2'); font-weight: 250; font-style: normal; font-display: swap; }
+@font-face { font-family: '프리젠테이션'; src: url('https://cdn.jsdelivr.net/gh/seochehub/fonts-01@2.0.0/freesentation/Freesentation-2ExtraLight.woff2') format('woff2'); font-weight: 260; font-style: normal; font-display: swap; }
+@font-face { font-family: '프리젠테이션'; src: url('https://cdn.jsdelivr.net/gh/seochehub/fonts-01@2.0.0/freesentation/Freesentation-3Light.woff2') format('woff2'); font-weight: 300; font-style: normal; font-display: swap; }
+@font-face { font-family: '프리젠테이션'; src: url('https://cdn.jsdelivr.net/gh/seochehub/fonts-01@2.0.0/freesentation/Freesentation-4Regular.woff2') format('woff2'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: '프리젠테이션'; src: url('https://cdn.jsdelivr.net/gh/seochehub/fonts-01@2.0.0/freesentation/Freesentation-5Medium.woff2') format('woff2'); font-weight: 500; font-style: normal; font-display: swap; }
+@font-face { font-family: '프리젠테이션'; src: url('https://cdn.jsdelivr.net/gh/seochehub/fonts-01@2.0.0/freesentation/Freesentation-6SemiBold.woff2') format('woff2'); font-weight: 600; font-style: normal; font-display: swap; }
+@font-face { font-family: '프리젠테이션'; src: url('https://cdn.jsdelivr.net/gh/seochehub/fonts-01@2.0.0/freesentation/Freesentation-7Bold.woff2') format('woff2'); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: '프리젠테이션'; src: url('https://cdn.jsdelivr.net/gh/seochehub/fonts-01@2.0.0/freesentation/Freesentation-8ExtraBold.woff2') format('woff2'); font-weight: 800; font-style: normal; font-display: swap; }
+@font-face { font-family: '프리젠테이션'; src: url('https://cdn.jsdelivr.net/gh/seochehub/fonts-01@2.0.0/freesentation/Freesentation-9Black.woff2') format('woff2'); font-weight: 900; font-style: normal; font-display: swap; }
 ```

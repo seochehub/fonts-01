@@ -15,7 +15,7 @@
 ## 웹폰트로 쓰기
 
 ```css
-@font-face { font-family: '부산단디명조'; src: url('https://cdn.jsdelivr.net/gh/seochehub/fonts-01@1.0.0/busan-dandi-myeongjo/BusanDandiMyeongjoL.woff2') format('woff2'); font-weight: 300; font-style: normal; font-display: swap; }
-@font-face { font-family: '부산단디명조'; src: url('https://cdn.jsdelivr.net/gh/seochehub/fonts-01@1.0.0/busan-dandi-myeongjo/BusanDandiMyeongjoM.woff2') format('woff2'); font-weight: 500; font-style: normal; font-display: swap; }
-@font-face { font-family: '부산단디명조'; src: url('https://cdn.jsdelivr.net/gh/seochehub/fonts-01@1.0.0/busan-dandi-myeongjo/BusanDandiMyeongjoB.woff2') format('woff2'); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: '부산단디명조'; src: url('https://cdn.jsdelivr.net/gh/seochehub/fonts-01@2.0.0/busan-dandi-myeongjo/BusanDandiMyeongjoL.woff2') format('woff2'); font-weight: 300; font-style: normal; font-display: swap; }
+@font-face { font-family: '부산단디명조'; src: url('https://cdn.jsdelivr.net/gh/seochehub/fonts-01@2.0.0/busan-dandi-myeongjo/BusanDandiMyeongjoM.woff2') format('woff2'); font-weight: 500; font-style: normal; font-display: swap; }
+@font-face { font-family: '부산단디명조'; src: url('https://cdn.jsdelivr.net/gh/seochehub/fonts-01@2.0.0/busan-dandi-myeongjo/BusanDandiMyeongjoB.woff2') format('woff2'); font-weight: 700; font-style: normal; font-display: swap; }
 ```

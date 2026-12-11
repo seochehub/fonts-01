@@ -15,7 +15,7 @@
 ## 웹폰트로 쓰기
 
 ```css
-@font-face { font-family: '부산단디고딕'; src: url('https://cdn.jsdelivr.net/gh/seochehub/fonts-01@1.0.0/busan-dandi-gothic/BusanDandiGothicL.woff2') format('woff2'); font-weight: 300; font-style: normal; font-display: swap; }
-@font-face { font-family: '부산단디고딕'; src: url('https://cdn.jsdelivr.net/gh/seochehub/fonts-01@1.0.0/busan-dandi-gothic/BusanDandiGothicM.woff2') format('woff2'); font-weight: 500; font-style: normal; font-display: swap; }
-@font-face { font-family: '부산단디고딕'; src: url('https://cdn.jsdelivr.net/gh/seochehub/fonts-01@1.0.0/busan-dandi-gothic/BusanDandiGothicB.woff2') format('woff2'); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: '부산단디고딕'; src: url('https://cdn.jsdelivr.net/gh/seochehub/fonts-01@2.0.0/busan-dandi-gothic/BusanDandiGothicL.woff2') format('woff2'); font-weight: 300; font-style: normal; font-display: swap; }
+@font-face { font-family: '부산단디고딕'; src: url('https://cdn.jsdelivr.net/gh/seochehub/fonts-01@2.0.0/busan-dandi-gothic/BusanDandiGothicM.woff2') format('woff2'); font-weight: 500; font-style: normal; font-display: swap; }
+@font-face { font-family: '부산단디고딕'; src: url('https://cdn.jsdelivr.net/gh/seochehub/fonts-01@2.0.0/busan-dandi-gothic/BusanDandiGothicB.woff2') format('woff2'); font-weight: 700; font-style: normal; font-display: swap; }
 ```
